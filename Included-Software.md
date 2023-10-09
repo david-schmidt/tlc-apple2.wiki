@@ -1,3 +1,5 @@
+Not all cartridges have successfully transferred yet, for one reason or another.  Successful images are linked below:
+
 ![MECC Grammar Gobble Picture Chompers Cartridge](https://github.com/david-schmidt/tlc-apple2/blob/main/doc/images/MECCGrammarGobblePictureChompers.jpg)  
   MECC Grammar Gobble  
   [MECC Picture Chompers](https://github.com/david-schmidt/tlc-apple2/blob/main/file/K.CHOMP.dsk)
