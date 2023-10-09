@@ -1,5 +1,44 @@
+## ROM contents
+
 The ROM for the system is essentially the same as the Enhanced IIe; some differences are noted by @inexorabletash:  
 https://github.com/david-schmidt/tlc-apple2/issues/1#issue-1658966158
+
+Nonbanked ROM dump is available in binary and in monitor ROM disassembly form:
+
+  * [`C100-FFFF.bin`](https://github.com/david-schmidt/tlc-apple2/blob/master/rom/C100-FFFF.bin) - Raw binary
+  * [`C100-FFFF.txt`](https://github.com/david-schmidt/tlc-apple2/blob/master/rom/C100-FFFF.txt) - Monitor disassembly
+
+Banked ROM exists in slots 2 and 3.  The contents have been dumped as follows:
+
+  Slot 2:
+  * [`S2-C800-CFFF.bin`](https://github.com/david-schmidt/tlc-apple2/blob/master/rom/S2-C800-CFFF.bin) - Raw binary
+  * [`S2-C800-CFFF.txt`](https://github.com/david-schmidt/tlc-apple2/blob/master/rom/S2-C800-CFFF.txt) - Monitor disassembly
+
+  Slot 3:
+  * [`S3-C800-CFFF.bin`](https://github.com/david-schmidt/tlc-apple2/blob/master/rom/S3-C800-CFFF.bin) - Raw binary
+  * [`S3-C800-CFFF.txt`](https://github.com/david-schmidt/tlc-apple2/blob/master/rom/S3-C800-CFFF.txt) - Monitor disassembly
+
+## File contents
+
+The TLC comes with a virtual disk available in slot 6, drive 1 as volume `/LTWIN`.  This is the volume that is booted when the machine turns on.
+The contents of it are as follows:
+
+```
+]catalog
+
+/LTWIN
+
+ NAME          TYPE  BLOCKS  MODIFIED         CREATED          ENDFILE SUBTYPE
+
+ BASIC.SYSTEM   SYS      21   6-DEC-91 16:48   6-DEC-91 16:48    10240
+ PRODOS         SYS      35   6-MAY-93 17:10   2-NOV-92 21:09    17128
+ STARTUP        BAS       1  <NO DATE>        <NO DATE>            176
+ KERLT101       BIN      50  11-JAN-96  9:18  11-JAN-96  9:18    24764 A=$1400
+
+BLOCKS FREE:  14     BLOCKS USED:  114     TOTAL BLOCKS:  128
+```
+
+
 
 #### File contents
 
