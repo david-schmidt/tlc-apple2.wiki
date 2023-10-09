@@ -53,6 +53,11 @@ I do software, not hardware.  I mean, I can do "hardware" with an Arduino - but 
 
 I had one more hardware lesson to learn.  I can't just point the varying TTL signal at the pushbutton input on the TLC - that's not what it's "looking for."  It's looking for a +5v connection (through a resistor) or not based on your mashing a button.  Or not.  So I need an electronic switch that is flipped based on the state of a TTL signal.  Do you know what does that job?  That's right!  A _transistor_.  I looked up what hardware and software guru Michael J. Mahon used for his [NadaNet project](http://michaeljmahon.com/NadaNet.html) and used what he did, a 2N4401 NPN one.  I googled "tell me how a transistor works like I'm a 5th grader" and even though they didn't at all do that, I did have what I needed.  Here is my explanation of an NPN transistor: a signal (or voltage) will flow from Collector to Emitter based on the presence or absence of a [different] signal arriving at the Base.  In other words, the Base is the switch, and the signal flows or doesn't based on the state of that switch from the Collector to Emitter.  There you go, 5th grader.  (PNP is kind of the opposite, I think.  I didn't get that far in 5th grade.)
 
+Here's my crayon rendering of the schematic - the DE-9 connector is male, plugging into the joystick port:  
+![JoyBang schematic picture](https://github.com/ADTPro/adtpro/blob/tlc-grub/doc/images/JoyBangCircuit.png)  
+The level shifter could be any of a number of devices that perform similarly to this non-specific example:  
+https://mou.sr/3F9Yp4H
+
 #### Tying it All Together
 
 So I now have both input and output engines: sound can push data out, and one of the joystick pushbuttons plus a bunch of electronic signal transformery coupled with my cycle-counted bit bangery can pull data in.  Now what we need is... software on the TLC.
