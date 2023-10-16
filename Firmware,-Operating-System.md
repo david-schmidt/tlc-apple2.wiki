@@ -38,28 +38,6 @@ The contents of it are as follows:
 BLOCKS FREE:  14     BLOCKS USED:  114     TOTAL BLOCKS:  128
 ```
 
-
-
-#### File contents
-
-The TLC comes with a virtual disk available in slot 6, drive 1 as volume `/LTWIN`.  It's not physically removable, and if you insert two cartridges of your own, it gets disconnected.  This is the volume that is booted when the machine turns on.
-The contents of it are as follows:
-
-```
-]catalog
-
-/LTWIN
-
- NAME          TYPE  BLOCKS  MODIFIED         CREATED          ENDFILE SUBTYPE
-
- BASIC.SYSTEM   SYS      21   6-DEC-91 16:48   6-DEC-91 16:48    10240
- PRODOS         SYS      35   6-MAY-93 17:10   2-NOV-92 21:09    17128
- STARTUP        BAS       1  <NO DATE>        <NO DATE>            176
- KERLT101       BIN      50  11-JAN-96  9:18  11-JAN-96  9:18    24764 A=$1400
-
-BLOCKS FREE:  14     BLOCKS USED:  114     TOTAL BLOCKS:  128
-```
-
 The `PRODOS` included is modified, probably with a substituted device driver for the cartridge ports and for shuffling the boot volume out of the way if two cartridges are present.  It won't boot as-is on an emulator.
 
 #### STARTUP
