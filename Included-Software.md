@@ -20,5 +20,5 @@ Not all cartridges have successfully transferred yet, for one reason or another.
   Scholastic Math Shop Fractions & Decimals
 
 ![RAM disk](https://github.com/david-schmidt/tlc-apple2/blob/main/doc/images/RAMDisk.jpg)  
-  [ProDOS-formatted](https://github.com/david-schmidt/tlc-apple2/blob/main/file/RAMDisk.po)  
-  [DOS 3.3-formatted](https://github.com/david-schmidt/tlc-apple2/blob/main/file/RAMDOS.dsk)  
+  [Blank, ProDOS-formatted](https://github.com/david-schmidt/tlc-apple2/blob/main/file/RAMDisk.po)  
+  [Blank, DOS 3.3-formatted](https://github.com/david-schmidt/tlc-apple2/blob/main/file/RAMDOS.dsk)  
