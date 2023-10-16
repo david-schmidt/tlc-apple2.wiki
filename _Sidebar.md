@@ -1,1 +1,0 @@
-[Operating Systems](https://github.com/david-schmidt/tlc-apple2/wiki/Operating-Systems)
