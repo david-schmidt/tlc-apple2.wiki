@@ -556,3 +556,42 @@ D6E7-   60          RTS
 D6E8-   18          CLC
 D6E9-   60          RTS
 ```
+
+#### DOS 3.3
+
+The TLC supports DOS 3.3, and has a custom version of it both burned into the ROMs of DOS-based cartridges and will optionally format the RAM disk as DOS 3.3 as well.  The normal DOS 3.3 seek routine has been replaced with a driver that uses the same techniques and softswitches as the ProDOS Disk II code.
+
+The DOS seek routine, for instance:
+
+```
+03A0-   86 2B       STX   $2B
+03A2-   85 2A       STA   $2A
+03A4-   8D 78 04    STA   $0478
+03A7-   4A          LSR
+03A8-   85 2E       STA   $2E
+03AA-   A2 00       LDX   #$00
+03AC-   86 2D       STX   $2D
+03AE-   A6 2B       LDX   $2B
+03B0-   D0 05       BNE   $03B7
+03B2-   AD 78 04    LDA   $0478
+03B5-   85 2E       STA   $2E
+03B7-   4A          LSR
+03B8-   4A          LSR
+03B9-   4A          LSR
+03BA-   4A          LSR
+03BB-   9D 82 C0    STA   $C082,X
+03BE-   A5 2D       LDA   $2D
+03C0-   29 0F       AND   #$0F
+03C2-   85 2D       STA   $2D
+03C4-   A5 2E       LDA   $2E
+03C6-   0A          ASL
+03C7-   0A          ASL
+03C8-   0A          ASL
+03C9-   0A          ASL
+03CA-   05 2D       ORA   $2D
+03CC-   9D 81 C0    STA   $C081,X
+03CF-   A9 00       LDA   #$00
+03D1-   9D 80 C0    STA   $C080,X
+03D4-   9D 83 C0    STA   $C083,X
+03D7-   60          RTS
+```
