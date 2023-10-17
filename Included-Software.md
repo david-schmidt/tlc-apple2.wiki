@@ -4,7 +4,7 @@ Not all cartridges have successfully transferred yet, for one reason or another.
   MECC Grammar Gobble  
   [MECC Picture Chompers](https://github.com/david-schmidt/tlc-apple2/blob/main/file/K.CHOMP.dsk)
 
-![MECC Invisible Bugs Sun and Seasons Cartridge](https://github.com/david-schmidt/tlc-apple2/blob/main/doc/images/MECCGrammarGobblePictureChompers.jpg)  
+![MECC Invisible Bugs Sun and Seasons Cartridge](https://github.com/david-schmidt/tlc-apple2/blob/main/doc/images/MECCInvisibleBugs-SunAndSeasons.jpg)  
   [MECC Invisible Bugs](https://github.com/david-schmidt/tlc-apple2/blob/main/file/INVISIBLE.BUGS.dsk)  
   [MECC Sun and Seasons](https://github.com/david-schmidt/tlc-apple2/blob/main/file/SEASONS.dsk)
 
